@@ -1,0 +1,61 @@
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Cache
+.cache/
+.next/
+.nuxt/
+.vercel/
+.firebase/
+coverage/
+*.tsbuildinfo
+
+# Package lock files (optional: uncomment one if needed)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Dependency analyzers
+.npm/
+yarn-error.log
+
+# Misc
+*.local
+*.pid
+*.seed
+*.pid.lock
